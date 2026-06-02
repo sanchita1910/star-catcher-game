@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Star Catcher</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="top-bar" aria-label="Game stats">
+        <div>
+          <span class="label">Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div>
+          <span class="label">Best</span>
+          <strong id="best">0</strong>
+        </div>
+        <div>
+          <span class="label">Lives</span>
+          <strong id="lives">3</strong>
+        </div>
+      </section>
+
+      <section class="stage-wrap">
+        <canvas id="game" width="720" height="520" aria-label="Star Catcher game"></canvas>
+        <div id="overlay" class="overlay">
+          <h1>Star Catcher</h1>
+          <p>Collect gold stars. Dodge the red asteroids. Survive as long as you can.</p>
+          <button id="startButton" type="button">Start Game</button>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="Touch controls">
+        <button id="leftButton" type="button" aria-label="Move left">
+          <span aria-hidden="true">&larr;</span>
+        </button>
+        <button id="pauseButton" type="button">Pause</button>
+        <button id="rightButton" type="button" aria-label="Move right">
+          <span aria-hidden="true">&rarr;</span>
+        </button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
